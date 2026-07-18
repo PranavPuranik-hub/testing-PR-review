@@ -1,0 +1,36 @@
+[
+    {
+        "number": 200,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "topic": "Graph",
+        "explanation": "Count connected groups of land in a grid.",
+        "helpToThink": "When you visit one land cell, can you visit all connected land?",
+        "hint": "Use DFS or BFS.",
+        "approach": "Traverse each island completely before counting another.",
+        "code": "DFS traversal.",
+        "timeComplexity": "O(m × n)",
+        "spaceComplexity": "O(m × n)",
+        "similar": [
+            "Max Area of Island",
+            "Surrounded Regions"
+        ]
+    },
+    {
+        "number": 133,
+        "title": "Clone Graph",
+        "difficulty": "Medium",
+        "topic": "Graph",
+        "explanation": "Create a deep copy of a graph.",
+        "helpToThink": "How will you avoid cloning the same node twice?",
+        "hint": "Store visited nodes.",
+        "approach": "DFS with HashMap.",
+        "code": "DFS recursive solution.",
+        "timeComplexity": "O(V + E)",
+        "spaceComplexity": "O(V)",
+        "similar": [
+            "Course Schedule",
+            "Graph Valid Tree"
+        ]
+    }
+]

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <header class="app-header">
+        <h1>DSA HELPER</h1>
+        <p>Learn DSA Step by Step</p>
+    </header>
+
+    <!-- Data Structure -->
+    <section class="border-box">
+
+        <h3>Select Data Structure</h3>
+
+        <div class="radio-group">
+
+            <label>
+                <input type="radio"
+                       name="datatype"
+                       value="arrays">
+                Arrays
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="datatype"
+                       value="linkedlist">
+                Linked List
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="datatype"
+                       value="tree">
+                Tree
+            </label>
+
+            <label>
+                <input type="radio"
+                       name="datatype"
+                       value="graph">
+                Graph
+            </label>
+
+        </div>
+
+    </section>
+
+
+    <!-- Search Problem -->
+    <section>
+
+        <input
+            type="text"
+            id="problemInput"
+            class="input-field border-box"
+            placeholder="Enter Problem Name or LeetCode Number">
+
+    </section>
+
+
+    <!-- Help Type -->
+    <section class="border-box">
+
+        <label for="helpChoice">
+            Select Help Type
+        </label>
+
+        <select id="helpChoice">
+
+            <option value="explanation">
+                Explanation
+            </option>
+
+            <option value="hint">
+                Hint
+            </option>
+
+            <option value="thinking">
+                Help Me Think
+            </option>
+
+            <option value="approach">
+                Approach
+            </option>
+
+            <option value="code">
+                Code
+            </option>
+
+        </select>
+
+    </section>
+
+
+    <!-- Buttons -->
+    <section class="button-container">
+
+        <button id="searchBtn">
+            Search
+        </button>
+
+        <button id="helpBtn">
+            More Help
+        </button>
+
+        <button id="questionBtn">
+            More Questions
+        </button>
+
+        <button id="resetBtn">
+            Reset
+        </button>
+
+    </section>
+
+
+    <!-- Output -->
+    <section class="border-box solution-box">
+
+        <h3>Output</h3>
+
+        <div id="solutionBox">
+
+            Select a topic and search a problem.
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="scripts.js"></script>
+
+</body>
+</html>

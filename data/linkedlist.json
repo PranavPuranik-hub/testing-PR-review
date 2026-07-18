@@ -1,0 +1,53 @@
+[
+    {
+        "number": 206,
+        "title": "Reverse Linked List",
+        "difficulty": "Easy",
+        "topic": "Linked List",
+        "explanation": "Reverse a singly linked list.",
+        "helpToThink": "What pointers need to change while moving forward?",
+        "hint": "Keep track of previous, current and next nodes.",
+        "approach": "Reverse links one by one while traversing.",
+        "code": "Iterative three-pointer solution.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)",
+        "similar": [
+            "Reverse Between",
+            "Swap Nodes in Pairs"
+        ]
+    },
+    {
+        "number": 876,
+        "title": "Middle of the Linked List",
+        "difficulty": "Easy",
+        "topic": "Linked List",
+        "explanation": "Return the middle node of a linked list.",
+        "helpToThink": "Can two pointers move at different speeds?",
+        "hint": "Use slow and fast pointers.",
+        "approach": "Fast moves two steps while slow moves one.",
+        "code": "Fast and slow pointer solution.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)",
+        "similar": [
+            "Linked List Cycle",
+            "Palindrome Linked List"
+        ]
+    },
+    {
+        "number": 141,
+        "title": "Linked List Cycle",
+        "difficulty": "Easy",
+        "topic": "Linked List",
+        "explanation": "Determine whether a linked list contains a cycle.",
+        "helpToThink": "Imagine two runners moving at different speeds.",
+        "hint": "Will they ever meet?",
+        "approach": "Use Floyd's Cycle Detection Algorithm.",
+        "code": "Fast and slow pointer solution.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)",
+        "similar": [
+            "Cycle II",
+            "Happy Number"
+        ]
+    }
+]

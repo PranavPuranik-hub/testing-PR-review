@@ -1,0 +1,36 @@
+[
+    {
+        "number": 104,
+        "title": "Maximum Depth of Binary Tree",
+        "difficulty": "Easy",
+        "topic": "Tree",
+        "explanation": "Find the maximum depth of a binary tree.",
+        "helpToThink": "Think recursively about left and right subtrees.",
+        "hint": "Depth equals one plus the larger subtree depth.",
+        "approach": "Recursive DFS traversal.",
+        "code": "Recursive depth calculation.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(h)",
+        "similar": [
+            "Minimum Depth",
+            "Balanced Binary Tree"
+        ]
+    },
+    {
+        "number": 226,
+        "title": "Invert Binary Tree",
+        "difficulty": "Easy",
+        "topic": "Tree",
+        "explanation": "Swap every left child with its right child.",
+        "helpToThink": "What happens if every node swaps its children?",
+        "hint": "Process every node once.",
+        "approach": "Recursive traversal swapping children.",
+        "code": "Recursive solution.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(h)",
+        "similar": [
+            "Same Tree",
+            "Symmetric Tree"
+        ]
+    }
+]

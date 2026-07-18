@@ -1,0 +1,54 @@
+[
+    {
+        "number": 1,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "topic": "Array",
+        "explanation": "Find two indices whose values add up to the target value.",
+        "helpToThink": "Think about remembering numbers you've already visited instead of checking every pair.",
+        "hint": "Can you store previously seen numbers in a data structure?",
+        "approach": "Use a HashMap to store visited numbers and their indices.",
+        "code": "Optimal solution uses a HashMap with O(n) time complexity.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)",
+        "similar": [
+            "Contains Duplicate",
+            "Two Sum II",
+            "3Sum"
+        ]
+    },
+    {
+        "number": 121,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "topic": "Array",
+        "explanation": "Find the maximum profit by buying and selling a stock once.",
+        "helpToThink": "Track the minimum price you've seen so far.",
+        "hint": "Can today's price give more profit than yesterday?",
+        "approach": "Maintain the minimum value while traversing the array.",
+        "code": "Traverse once while updating minimum price and maximum profit.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)",
+        "similar": [
+            "Maximum Subarray",
+            "Container With Most Water"
+        ]
+    },
+    {
+        "number": 283,
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "topic": "Array",
+        "explanation": "Move all zeros to the end while maintaining the order of non-zero elements.",
+        "helpToThink": "Think about using two pointers.",
+        "hint": "One pointer tracks non-zero elements.",
+        "approach": "Swap non-zero elements to the front using two pointers.",
+        "code": "Two-pointer solution.",
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)",
+        "similar": [
+            "Remove Duplicates",
+            "Sort Colors"
+        ]
+    }
+]
