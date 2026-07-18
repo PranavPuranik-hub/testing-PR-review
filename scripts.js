@@ -10,6 +10,7 @@ const searchBtn = document.getElementById("searchBtn");
 const resetBtn = document.getElementById("resetBtn");
 const helpBtn = document.getElementById("helpBtn");
 const questionBtn = document.getElementById("questionBtn");
+const questionBtn = document.getElementById("questionBtn");
 
 // Stores the currently selected problem
 let currentProblem = null;
