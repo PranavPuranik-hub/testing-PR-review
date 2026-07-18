@@ -1,12 +1,5 @@
 name: PR Review
 
-# ─────────────────────────────────────────────────────────────────────
-# THIS IS THE ONLY FILE NEEDED IN EACH CLIENT REPO.
-# Add this file to .github/workflows/caller.yml in every repo.
-# Replace YOUR_USERNAME with your actual GitHub username.
-# Never edit this file again — all logic is in central-workflows.
-# ─────────────────────────────────────────────────────────────────────
-
 on:
   pull_request:
     types: [opened, synchronize, reopened]
@@ -14,4 +7,7 @@ on:
 jobs:
   review:
     uses: PranavPuranik-hub/central-workflows/.github/workflows/reusable-pr-review.yml@main
-    secrets: inherit
+    secrets:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+      MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
